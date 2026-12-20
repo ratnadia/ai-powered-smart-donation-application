@@ -1,0 +1,15 @@
+/* ==========================================================================
+   AI-POWERED SMART DONATION APPLICATION — PUBLIC UTILITIES
+   ========================================================================== */
+
+.home-page {
+  background: var(--bg-canvas);
+  color: var(--text-body);
+}
+
+.section-label {
+  color: var(--accent-pink);
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}

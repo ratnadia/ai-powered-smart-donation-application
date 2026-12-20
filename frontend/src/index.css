@@ -1,0 +1,363 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import "./styles/design-tokens.css";
+
+:root {
+  /* Mappings linked to design system tokens */
+  --blue-primary: var(--primary-blue);
+  --blue-hover: var(--primary-blue-hover);
+  --blue-light: var(--bg-soft-blue);
+  --blue-subtle: var(--border-light);
+  --blue-glow: var(--primary-blue-glow);
+
+  --pink-accent: var(--accent-pink);
+  --pink-hover: var(--accent-pink-hover);
+  --pink-light: var(--bg-soft-pink);
+  --pink-subtle: var(--accent-pink-soft);
+  --pink-glow: var(--accent-pink-glow);
+
+  --teal-accent: var(--primary-teal);
+  --teal-hover: var(--primary-teal-hover);
+  --teal-light: var(--accent-mint);
+  --teal-subtle: var(--primary-teal-soft);
+  --teal-glow: var(--primary-teal-glow);
+
+  --amber-accent: var(--accent-yellow);
+  --amber-light: var(--accent-pale-yellow);
+  --amber-subtle: rgba(246, 223, 145, 0.38);
+  --amber-dark: #8c6000;
+
+  --emerald-accent: var(--status-success);
+  --emerald-light: var(--status-success-bg);
+
+  --error: var(--status-danger);
+  --error-light: var(--status-danger-bg);
+  --error-border: var(--status-danger-border);
+  --error-text: var(--status-danger-text);
+
+  /* Surface Names */
+  --paper: var(--bg-canvas);
+  --white: var(--bg-surface);
+  --ink: var(--text-heading);
+  --muted: var(--text-muted);
+  --line: var(--border-subtle);
+  --surface-muted: var(--bg-surface-soft);
+  --surface-interactive: var(--bg-soft-blue);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 280px;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 280px;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--text-body);
+  background-color: var(--bg-canvas);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: rgba(52, 120, 212, 0.2);
+  color: var(--text-primary);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin-top: 0;
+  color: var(--text-heading);
+  font-family: var(--font-sans);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.25;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 2px solid var(--primary-blue);
+  outline-offset: 2px;
+}
+
+/* App Shell Structure */
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  background: var(--bg-canvas);
+  overflow-x: hidden;
+}
+
+.app-shell-portal {
+  height: 100vh;
+  height: 100dvh;
+  min-height: 0;
+  overflow: hidden;
+}
+
+#main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-shell-portal #main-content {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.page-container {
+  width: min(1200px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+@media (max-width: 640px) {
+  .page-container { width: min(100% - 32px, 1200px); }
+}
+
+/* Standardized Button System */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 22px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-btn);
+  font-size: 14.5px;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+  user-select: none;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast);
+}
+
+.button:hover {
+  transform: translateY(-2px);
+}
+
+.button:active {
+  transform: translateY(0) scale(0.98);
+}
+
+.button-primary {
+  background: var(--primary-blue);
+  color: #ffffff;
+  border-color: rgba(33, 150, 224, 0.4);
+  box-shadow: 0 4px 14px var(--primary-blue-glow);
+}
+
+.button-primary:hover {
+  background: var(--primary-blue-hover);
+  box-shadow: 0 6px 20px var(--primary-blue-glow);
+  color: #ffffff;
+}
+
+.button-secondary {
+  border: 1.5px solid var(--primary-teal);
+  background: #ffffff;
+  color: var(--dark-teal);
+  box-shadow: var(--shadow-xs);
+}
+
+.button-secondary:hover {
+  border-color: var(--primary-teal);
+  background: var(--bg-soft-blue);
+  color: var(--dark-teal);
+  box-shadow: var(--shadow-sm);
+}
+
+.button-accent {
+  background: var(--accent-yellow);
+  color: var(--text-primary);
+  border: 1px solid #f2ca3a;
+  box-shadow: 0 4px 14px rgba(255, 217, 90, 0.35);
+}
+
+.button-accent:hover {
+  background: var(--accent-yellow-hover);
+  box-shadow: 0 6px 18px rgba(255, 217, 90, 0.45);
+  color: var(--text-primary);
+}
+
+.button-subtle {
+  background: var(--bg-soft-blue);
+  color: var(--primary-blue);
+  border: 1px solid var(--border-light);
+}
+
+.button-subtle:hover {
+  background: var(--bg-light-blue);
+  color: var(--primary-blue-hover);
+  border-color: var(--border-medium);
+}
+
+.button-full {
+  width: 100%;
+}
+
+.button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+/* Eyebrow Labels */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 10px;
+  padding: 5px 14px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-soft-blue);
+  color: var(--primary-blue);
+  font-size: 11.5px;
+  font-weight: 750;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border: 1px solid var(--border-light);
+}
+
+.eyebrow-pink {
+  background: var(--bg-soft-pink);
+  color: var(--accent-pink);
+  border-color: var(--accent-mint-border);
+}
+
+.eyebrow-teal {
+  background: var(--accent-mint);
+  color: var(--dark-teal);
+  border-color: var(--accent-mint-border);
+}
+
+/* Status Badges */
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+
+.status-pill::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.status-pill.pending,
+.status-pill.requested,
+.status-pill.partially_matched,
+.status-pill.awaiting_response,
+.status-pill.awaiting_pickup {
+  background: var(--status-warning-bg);
+  color: var(--status-warning-text);
+  border-color: var(--status-warning-border);
+}
+
+.status-pill.approved,
+.status-pill.available,
+.status-pill.verified,
+.status-pill.completed,
+.status-pill.fulfilled {
+  background: var(--status-success-bg);
+  color: var(--status-success-text);
+  border-color: var(--status-success-border);
+}
+
+.status-pill.rejected,
+.status-pill.cancelled {
+  background: var(--status-danger-bg);
+  color: var(--status-danger-text);
+  border-color: var(--status-danger-border);
+}
+
+.status-pill.open,
+.status-pill.normal,
+.status-pill.matched,
+.status-pill.pickup_scheduled,
+.status-pill.partially_fulfilled,
+.status-pill.fully_matched,
+.status-pill.picked_up {
+  background: var(--status-info-bg);
+  color: var(--status-info-text);
+  border-color: var(--status-info-border);
+}
+
+.status-pill.urgent,
+.status-pill.high {
+  background: var(--bg-soft-pink);
+  color: var(--accent-pink);
+  border-color: rgba(236, 22, 139, 0.3);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,195 @@
+/* ==========================================================================
+   AI-POWERED SMART DONATION APPLICATION — DESIGN SYSTEM TOKENS
+   Unified Modern SaaS Palette: Blue, Soft Pink, Warm Yellow, White
+   ========================================================================== */
+
+:root {
+  /* ------------------------------------------------------------------------
+     1. Primary & Brand Colours
+     ------------------------------------------------------------------------ */
+  --primary-blue: #3478D4;
+  --primary-blue-hover: #2864b6;
+  --primary-blue-soft: rgba(52, 120, 212, 0.12);
+  --primary-blue-glow: rgba(52, 120, 212, 0.22);
+
+  --deep-navy: #25334A;
+  --deep-navy-dark: #1b2739;
+  --deep-navy-soft: rgba(37, 51, 74, 0.08);
+
+  /* Compatibility names now resolve to non-green brand treatments. */
+  --dark-teal: #25334A;
+  --dark-teal-soft: rgba(37, 51, 74, 0.1);
+
+  --primary-teal: #D81B60;
+  --primary-teal-hover: #C2185B;
+  --primary-teal-soft: rgba(216, 27, 96, 0.12);
+  --primary-teal-glow: rgba(216, 27, 96, 0.27);
+
+  --cyan: #5A91DC;
+  --cyan-hover: #407bc7;
+  --cyan-soft: rgba(90, 145, 220, 0.14);
+
+  /* Primary Brand aliases */
+  --brand-primary: var(--primary-blue);
+  --brand-navy: var(--deep-navy);
+  --brand-dark-teal: var(--dark-teal);
+  --brand-teal: var(--primary-teal);
+  --brand-cyan: var(--cyan);
+
+  /* ------------------------------------------------------------------------
+     2. Background & Surface Colours
+     ------------------------------------------------------------------------ */
+  --bg-main: #F6F8FC;
+  --bg-soft-blue: #EEF4FD;
+  --bg-light-blue: #E2ECFB;
+  --bg-white: #FFFFFF;
+  --bg-soft-pink: #FCEAF5;
+  --bg-light-lavender: #F5EEFA;
+
+  /* Surface tokens */
+  --bg-canvas: #F6F8FB;
+  --bg-canvas-alt: #EDF6FC;
+  --bg-surface: #FFFFFF;
+  --bg-surface-elevated: #FFFFFF;
+  --bg-surface-soft: #F8FAFC;
+  --bg-card: #FFFFFF;
+  --bg-glass: rgba(255, 255, 255, 0.92);
+
+  /* Borders & Dividers */
+  --border-subtle: #E5EAF0;
+  --border-light: #D8E1EA;
+  --border-medium: #C6D2DF;
+  --border-focus: var(--primary-blue);
+
+  /* ------------------------------------------------------------------------
+     3. Accent Colours
+     ------------------------------------------------------------------------ */
+  --accent-pink: #D81B60;
+  --accent-pink-hover: #C2185B;
+  --accent-pink-soft: rgba(216, 27, 96, 0.10);
+  --accent-pink-glow: rgba(216, 27, 96, 0.25);
+
+  --accent-yellow: #F6DF91;
+  --accent-yellow-hover: #F2CF63;
+  --accent-yellow-text: #172438;
+  --accent-pale-yellow: #FFF8E8;
+  --accent-pale-yellow-border: #f1d982;
+
+  --accent-mint: #FFF1F5;
+  --accent-mint-text: #8b4d62;
+  --accent-mint-border: #f3c4d2;
+
+  /* ------------------------------------------------------------------------
+     4. High-Contrast Typography Colours
+     ------------------------------------------------------------------------ */
+  --text-primary: #25334A;
+  --text-secondary: #526178;
+  --text-muted: #718096;
+  --text-white: #FFFFFF;
+
+  --text-heading: var(--text-primary);
+  --text-body: var(--text-primary);
+  --text-subtle: var(--text-muted);
+  --text-inverse: #FFFFFF;
+
+  /* ------------------------------------------------------------------------
+     5. Functional & Status Badges
+     ------------------------------------------------------------------------ */
+  --status-success: #31805f;
+  --status-success-bg: #E8F5EE;
+  --status-success-border: #bee2cc;
+  --status-success-text: #1f6247;
+
+  --status-warning: #9a6b00;
+  --status-warning-bg: #FFF4C7;
+  --status-warning-border: #fae498;
+  --status-warning-text: #704e00;
+
+  --status-danger: #d11e48;
+  --status-danger-bg: #FCEAF5;
+  --status-danger-border: #f8cde6;
+  --status-danger-text: #8c0c2c;
+
+  --status-info: #2196E0;
+  --status-info-bg: #EAF5FF;
+  --status-info-border: #c8e3fb;
+  --status-info-text: #106399;
+
+  /* ------------------------------------------------------------------------
+     6. Typography System
+     ------------------------------------------------------------------------ */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-sans);
+
+  /* ------------------------------------------------------------------------
+     7. Radii & Dimensions (Cards: 14-24px, Inputs/Buttons: 10-14px)
+     ------------------------------------------------------------------------ */
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-input: 11px;
+  --radius-btn: 12px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-card: 18px;
+  --radius-xl: 20px;
+  --radius-2xl: 24px;
+  --radius-pill: 9999px;
+
+  /* ------------------------------------------------------------------------
+     8. Soft, Realistic SaaS Shadows
+     ------------------------------------------------------------------------ */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.03);
+  --shadow-sm: 0 3px 10px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.03);
+  --shadow-md: 0 10px 24px rgba(15, 23, 42, 0.07), 0 2px 5px rgba(15, 23, 42, 0.03);
+  --shadow-lg: 0 18px 40px rgba(15, 23, 42, 0.10), 0 4px 10px rgba(15, 23, 42, 0.04);
+  --shadow-xl: 0 24px 56px rgba(15, 23, 42, 0.14), 0 8px 18px rgba(15, 23, 42, 0.05);
+  --shadow-card: 0 8px 22px rgba(15, 23, 42, 0.055), 0 1px 2px rgba(15, 23, 42, 0.025);
+  --shadow-card-hover: 0 16px 34px rgba(15, 23, 42, 0.10), 0 3px 7px rgba(15, 23, 42, 0.04);
+  --shadow-blue: 0 8px 24px rgba(33, 150, 224, 0.22);
+  --shadow-teal: 0 8px 24px rgba(233, 167, 188, 0.24);
+  --shadow-pink: 0 8px 24px rgba(236, 22, 139, 0.20);
+
+  /* Transitions */
+  --transition-fast: 150ms cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-standard: 240ms cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* ------------------------------------------------------------------------
+     9. Legacy Sunset Compatibility Mapping (redirected to new design tokens)
+     ------------------------------------------------------------------------ */
+  --sunset-coral: var(--primary-blue);
+  --sunset-coral-dark: var(--primary-blue-hover);
+  --sunset-coral-soft: var(--primary-blue-soft);
+  --sunset-coral-glow: var(--primary-blue-glow);
+
+  --warm-peach: var(--primary-teal);
+  --warm-peach-dark: var(--primary-teal-hover);
+  --warm-peach-soft: var(--primary-teal-soft);
+
+  --soft-blush: var(--bg-light-blue);
+  --soft-blush-light: var(--bg-soft-blue);
+  --soft-blush-soft: rgba(220, 238, 255, 0.5);
+  --soft-blush-border: var(--border-light);
+
+  --pastel-lilac: var(--accent-pink);
+  --pastel-lilac-dark: var(--accent-pink-hover);
+  --pastel-lilac-soft: var(--accent-pink-soft);
+
+  --dusty-periwinkle: var(--cyan);
+  --dusty-periwinkle-dark: var(--cyan-hover);
+  --dusty-periwinkle-soft: var(--cyan-soft);
+}
+
+/* --------------------------------------------------------------------------
+   Modern Brand Gradients
+   -------------------------------------------------------------------------- */
+.sky-gradient {
+  background: linear-gradient(135deg, #25334A 0%, #3478D4 52%, #E9A7BC 100%);
+}
+
+.sky-gradient-horizontal {
+  background: linear-gradient(135deg, #3478D4 0%, #5A91DC 50%, #E9A7BC 100%);
+}
+
+.sky-gradient-subtle {
+  background: linear-gradient(180deg, #EAF5FF 0%, #F5F9FD 100%);
+}
